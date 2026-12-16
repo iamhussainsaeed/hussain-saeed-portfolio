@@ -1,0 +1,5 @@
+# Replace the domain below when going live (see README.md)
+User-agent: *
+Allow: /
+
+Sitemap: https://iamhussainsaeed.github.io/hussain-saeed-portfolio/sitemap.xml

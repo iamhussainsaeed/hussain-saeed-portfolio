@@ -1,0 +1,9 @@
+{
+  "name": "Hussain Saeed — Creative Advertising for E-commerce Brands",
+  "short_name": "Hussain Saeed",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#14101c",
+  "theme_color": "#14101c",
+  "icons": [{ "src": "assets/images/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

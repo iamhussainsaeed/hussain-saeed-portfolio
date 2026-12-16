@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://iamhussainsaeed.github.io/hussain-saeed-portfolio with the real domain before going live. Single-page site: one URL, with image and video extensions. When /fr/ ships, add its <url> plus xhtml:link hreflang pairs (en / fr / x-default). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/fashion-boho-print-dress.jpg</video:thumbnail_loc>
+      <video:title>Boho print dress, in motion — AI UGC video ad sample (Fashion)</video:title>
+      <video:description>An outdoor try-on that lets the print do the talking — one spoken line, then fabric, light and movement carry the ad. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-fashion/fashion-boho-print-dress.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/fashion-cream-wrap-dress.jpg</video:thumbnail_loc>
+      <video:title>Cream wrap dress, daylight try-on — AI UGC video ad sample (Fashion)</video:title>
+      <video:description>A quiet, music-led try-on: soft daylight, an unhurried turn, and the drape of the dress as the whole argument. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-fashion/fashion-cream-wrap-dress.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/fashion-nap-dress-pockets.jpg</video:thumbnail_loc>
+      <video:title>The nap dress with pockets — AI UGC video ad sample (Fashion)</video:title>
+      <video:description>A classic direct-response structure — stop-the-scroll hook, the pocket proof, comfort-versus-brunch contrast, clear call to action. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-fashion/fashion-nap-dress-pockets.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/fashion-one-piece-swimsuit.jpg</video:thumbnail_loc>
+      <video:title>A one-piece that fits a long torso — AI UGC video ad sample (Fashion)</video:title>
+      <video:description>Problem first, product second: the fit frustration is named in the opening line, then demonstrated rather than described. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-fashion/fashion-one-piece-swimsuit.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/beauty-body-butter.jpg</video:thumbnail_loc>
+      <video:title>Body butter, texture first — AI UGC video ad sample (Beauty &amp; Skincare)</video:title>
+      <video:description>Dry skin as the hook, then the whipped texture in close-up — the demonstration shot is the ad. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-beauty/beauty-body-butter.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/beauty-serum-skin-tint.jpg</video:thumbnail_loc>
+      <video:title>Serum skin tint, one easy step — AI UGC video ad sample (Beauty &amp; Skincare)</video:title>
+      <video:description>Makeup, skincare and SPF folded into a single routine, shown being blended in rather than promised in words. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-beauty/beauty-serum-skin-tint.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/beauty-solid-serum-balm.jpg</video:thumbnail_loc>
+      <video:title>A waterless solid serum balm — AI UGC video ad sample (Beauty &amp; Skincare)</video:title>
+      <video:description>Discovery-style UGC pacing: the unusual format is the hook, the application is the proof. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-beauty/beauty-solid-serum-balm.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/beauty-dry-shampoo.jpg</video:thumbnail_loc>
+      <video:title>Day-three hair, watch this — AI UGC video ad sample (Beauty &amp; Skincare)</video:title>
+      <video:description>The before is the hook. Flat, third-day hair, a spray, and the volume return shown in one continuous idea. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-beauty/beauty-dry-shampoo.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/wellness-red-light-wand.jpg</video:thumbnail_loc>
+      <video:title>A three-minute red-light ritual — AI UGC video ad sample (Wellness &amp; Devices)</video:title>
+      <video:description>A puffy morning face opens the ad; the wand’s glow and slow passes turn a device into a ritual. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-wellness/wellness-red-light-wand.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/wellness-adaptogen-drink.jpg</video:thumbnail_loc>
+      <video:title>The evening drink swap — AI UGC video ad sample (Wellness &amp; Devices)</video:title>
+      <video:description>A habit-swap story in twenty seconds: the nightly glass replaced, the can in hand, the flavour named. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-wellness/wellness-adaptogen-drink.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/home-turmeric-latte.jpg</video:thumbnail_loc>
+      <video:title>A morning turmeric latte — AI UGC video ad sample (Home &amp; Lifestyle)</video:title>
+      <video:description>Almost wordless and deliberately so — steam, pour and kitchen light. Ritual as advertising. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-home/home-turmeric-latte.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/thumbnails/ugc-samples/home-sleep-spray.jpg</video:thumbnail_loc>
+      <video:title>A night routine, finally quiet — AI UGC video ad sample (Home &amp; Lifestyle)</video:title>
+      <video:description>Tossing and turning as the opening problem, a dark cinematic bedroom, and the spray as the turning point. Watermarked English-language AI UGC sample cut with a scripted AI presenter; not a customer testimonial, and no brand partnership, endorsement or campaign result is claimed.</video:description>
+      <video:content_loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/videos/ai-ugc-home/home-sleep-spray.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shoe-limited-time-sale-bogo.webp</image:loc><image:title>Footwear sale creative — static ad from Hussain Saeed's portfolio</image:title><image:caption>Bold direct-response sale layout showing colourways and sole detail.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shoe-wide-toe-box-comfort.webp</image:loc><image:title>Wide toe-box comfort creative — static ad from Hussain Saeed's portfolio</image:title><image:caption>Audience-led comfort angle with clear product hero and BOGO offer.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shoe-black-friday-bogo.webp</image:loc><image:title>Black Friday BOGO creative — static ad from Hussain Saeed's portfolio</image:title><image:caption>Cleanest shoe piece: offer, price as shown in the ad, three feature ticks, urgency pill.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shirt-french-silhouette-studio.webp</image:loc><image:title>French shirt ad — studio — static ad from Hussain Saeed's portfolio</image:title><image:caption>Premium French menswear layout, serif headline, navy CTA.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shirt-french-sunglasses.webp</image:loc><image:title>French shirt ad — sunglasses — static ad from Hussain Saeed's portfolio</image:title><image:caption>Warm outdoor variant of the French shirt campaign.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shirt-fit-guide-english.webp</image:loc><image:title>Fit Guide: Shirts — static ad from Hussain Saeed's portfolio</image:title><image:caption>Minimal editorial English fit-guide creative.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shirt-french-feature-callouts.webp</image:loc><image:title>French shirt ad — feature callouts — static ad from Hussain Saeed's portfolio</image:title><image:caption>Feature-callout variant: Col Renforcé, Ourlet Profilé, Longueur Parfaite Non Rentrée, Convient à Toutes les Morphologies.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/shirt-french-smiling.webp</image:loc><image:title>French shirt ad — smiling — static ad from Hussain Saeed's portfolio</image:title><image:caption>Friendly sunlit variant; lower source resolution (538x964).</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/watch-silver-triptych.webp</image:loc><image:title>Luxury watch triptych — static ad from Hussain Saeed's portfolio</image:title><image:caption>Cinematic triptych, no ad copy; dial reads MASTERPIECE COLLECTION with small partly illegible dial text.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/watch-blue-dial-wrist.webp</image:loc><image:title>Blue-dial watch on wrist — static ad from Hussain Saeed's portfolio</image:title><image:caption>Clean premium lifestyle crop, no copy.</image:caption></image:image>
+    <image:image><image:loc>https://iamhussainsaeed.github.io/hussain-saeed-portfolio/assets/images/campaigns/portfolio-static-ads/watch-blue-dial-story.webp</image:loc><image:title>Blue-dial watch story panel — static ad from Hussain Saeed's portfolio</image:title><image:caption>Story-led luxury panel with product hero in the middle.</image:caption></image:image>
+  </url>
+</urlset>
